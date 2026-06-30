@@ -1,0 +1,1093 @@
+# 🚀 Frontend-UI-UX-Ideas
+
+> **The Ultimate Collection of Frontend Development, UI/UX, Web Design, React, Tailwind CSS, Figma, Three.js, AI Design & Developer Resources.**
+
+A curated list of high-quality resources to help developers and designers build beautiful, modern, accessible, and performant websites.
+
+Whether you're creating a Portfolio, SaaS, Dashboard, E-commerce Store, Admin Panel, AI App, Landing Page, or Mobile UI, you'll find everything you need here.
+
+---
+
+## ⭐ Support
+
+If you found this repository useful:
+
+* ⭐ Star the repository
+* 🍴 Fork it
+* 📢 Share it with other developers
+
+---
+
+# 📚 Table of Contents
+
+* 🎯 Icons
+* 🖼 Images
+* 🎨 Illustrations
+* 🎞 Animations
+* 🌌 Backgrounds
+* 🎨 Colors
+* 🌈 Gradients
+* 🔤 Fonts
+* 🎯 UI Inspiration
+* 📱 Mobile UI Inspiration
+* 🧩 Components
+* 🌿 Tailwind CSS
+* ⚛ React Libraries
+* 🌍 Three.js & 3D
+* 📊 Charts
+* 🎨 Figma
+* 🤖 AI Design
+* 🧠 UX
+* ♿ Accessibility
+* 🛠 Developer Tools
+* 🌟 Open Source Collections
+
+---
+
+# 🎯 Icons
+
+> Beautiful, scalable icons for websites, dashboards, SaaS products and mobile applications.
+
+| Resource                  | Description                          | Free    | Open Source | Link                                   |
+| ------------------------- | ------------------------------------ | ------- | ----------- | -------------------------------------- |
+| **Tabler Icons (GitHub)** | Massive SVG icon collection          | ✅       | ✅           | https://github.com/tabler/tabler-icons |
+| **Tabler Icons**          | Official Website                     | ✅       | ✅           | https://tabler.io/icons                |
+| **Lucide Icons**          | Modern icon pack                     | ✅       | ✅           | https://lucide.dev                     |
+| **Heroicons**             | Tailwind CSS icons                   | ✅       | ✅           | https://heroicons.com                  |
+| **Phosphor Icons**        | Flexible icon family                 | ✅       | ✅           | https://phosphoricons.com              |
+| **Remix Icon**            | Clean UI icons                       | ✅       | ✅           | https://remixicon.com                  |
+| **Icons8**                | Icons, illustrations, music & assets | ✅       | Partial     | https://icons8.com                     |
+| **Line Awesome**          | Font Awesome alternative             | ✅       | ✅           | https://icons8.com/line-awesome        |
+| **Bootstrap Icons**       | Bootstrap official icons             | ✅       | ✅           | https://icons.getbootstrap.com         |
+| **Material Symbols**      | Google Material icons                | ✅       | ✅           | https://fonts.google.com/icons         |
+| **Font Awesome**          | Industry standard icons              | Partial | Partial     | https://fontawesome.com                |
+| **CSS.gg**                | CSS & SVG icons                      | ✅       | ✅           | https://css.gg                         |
+| **Boxicons**              | Lightweight icons                    | ✅       | ✅           | https://boxicons.com                   |
+| **Iconoir**               | Elegant icon library                 | ✅       | ✅           | https://iconoir.com                    |
+| **Eva Icons**             | Open-source icons                    | ✅       | ✅           | https://akveo.github.io/eva-icons      |
+| **Feather Icons**         | Minimal SVG icons                    | ✅       | ✅           | https://feathericons.com               |
+| **Radix Icons**           | React-friendly icons                 | ✅       | ✅           | https://icons.radix-ui.com             |
+| **Ionicons**              | Ionic framework icons                | ✅       | ✅           | https://ionic.io/ionicons              |
+| **Simple Icons**          | Brand logos                          | ✅       | ✅           | https://simpleicons.org                |
+| **SVG Repo**              | 500K+ SVG assets                     | ✅       | Partial     | https://www.svgrepo.com                |
+
+---
+
+# 🖼 Free Images
+
+> High-quality royalty-free images for personal and commercial use.
+
+| Website           | Description                 | Free    | Link                        |
+| ----------------- | --------------------------- | ------- | --------------------------- |
+| Unsplash          | Professional photography    | ✅       | https://unsplash.com        |
+| Pexels            | Photos & videos             | ✅       | https://pexels.com          |
+| Pixabay           | Images, vectors & videos    | ✅       | https://pixabay.com         |
+| Burst by Shopify  | Business & eCommerce        | ✅       | https://burst.shopify.com   |
+| StockSnap         | HD Photography              | ✅       | https://stocksnap.io        |
+| Reshot            | Startup-friendly assets     | ✅       | https://reshot.com          |
+| Kaboompics        | Lifestyle photography       | ✅       | https://kaboompics.com      |
+| ISO Republic      | Premium-quality free images | ✅       | https://isorepublic.com     |
+| Life of Pix       | Artistic photography        | ✅       | https://lifeofpix.com       |
+| Gratisography     | Creative images             | ✅       | https://gratisography.com   |
+| Picjumbo          | Business & lifestyle        | ✅       | https://picjumbo.com        |
+| FoodiesFeed       | Food photography            | ✅       | https://www.foodiesfeed.com |
+| Free Nature Stock | Nature photography          | ✅       | https://freenaturestock.com |
+| SplitShire        | Artistic free photos        | ✅       | https://www.splitshire.com  |
+| Freepik           | Photos, vectors & PSD       | Partial | https://freepik.com         |
+
+---
+
+# 🎨 Illustrations
+
+> Modern illustrations for landing pages and SaaS products.
+
+| Resource             | Description                  | Free    | Link                                       |
+| -------------------- | ---------------------------- | ------- | ------------------------------------------ |
+| Storyset             | Animated illustrations       | ✅       | https://storyset.com                       |
+| unDraw               | Open-source illustrations    | ✅       | https://undraw.co                          |
+| DrawKit              | Premium quality vectors      | Partial | https://drawkit.com                        |
+| ManyPixels Gallery   | Free illustrations           | ✅       | https://www.manypixels.co/gallery          |
+| Open Doodles         | Hand-drawn illustrations     | ✅       | https://www.opendoodles.com                |
+| Humaaans             | Custom people illustrations  | ✅       | https://www.humaaans.com                   |
+| IRA Design           | Gradient illustrations       | ✅       | https://iradesign.io                       |
+| Blush                | Custom illustration builder  | Partial | https://blush.design                       |
+| Icons8 Illustrations | Premium assets               | Partial | https://icons8.com/illustrations           |
+| Ouch!                | Beautiful illustration packs | Partial | https://icons8.com/illustrations           |
+| Delesign             | Vector assets                | ✅       | https://delesign.com/free-designs/graphics |
+
+---
+
+# 🌄 Wallpapers & Artwork
+
+> Great sources for anime, gaming, desktop and creative wallpapers.
+
+| Website                          | Description               | Link                                              |
+| -------------------------------- | ------------------------- | ------------------------------------------------- |
+| DeviantArt                       | Digital art & wallpapers  | https://www.deviantart.com                        |
+| Boku No Hero Academia Collection | Anime artwork             | https://www.deviantart.com/tag/bokunoheroacademia |
+| Wallhaven                        | HD wallpapers             | https://wallhaven.cc                              |
+| AlphaCoders                      | Anime & gaming wallpapers | https://wall.alphacoders.com                      |
+| Wallpaper Abyss                  | Desktop wallpapers        | https://wall.alphacoders.com/by_category.php?id=3 |
+
+---
+
+# 📸 Stock Videos
+
+| Website        | Description         | Free    | Link                          |
+| -------------- | ------------------- | ------- | ----------------------------- |
+| Mixkit         | HD videos           | ✅       | https://mixkit.co             |
+| Coverr         | Hero section videos | ✅       | https://coverr.co             |
+| Pexels Videos  | Stock videos        | ✅       | https://www.pexels.com/videos |
+| Pixabay Videos | Free HD clips       | ✅       | https://pixabay.com/videos    |
+| Videvo         | Motion graphics     | Partial | https://www.videvo.net        |
+
+---
+
+# 📦 Asset Libraries
+
+| Website         | Description               | Link                        |
+| --------------- | ------------------------- | --------------------------- |
+| Icons8          | Icons, Photos, Music & AI | https://icons8.com          |
+| Envato Elements | Premium creative assets   | https://elements.envato.com |
+| Creative Market | UI assets & fonts         | https://creativemarket.com  |
+| UI8             | Premium UI Kits           | https://ui8.net             |
+| Gumroad         | Design resources          | https://gumroad.com         |
+
+---
+
+# 🎞 Animations
+
+> Make your websites feel alive with smooth animations, micro-interactions, loading screens, page transitions, and motion effects.
+
+| Resource           | Description                         | Free    | Open Source | Link                                 |
+| ------------------ | ----------------------------------- | ------- | ----------- | ------------------------------------ |
+| LottieFiles        | Lottie animations                   | Partial | ❌           | https://lottiefiles.com              |
+| Lottie Creator     | Create Lottie animations            | Partial | ❌           | https://creator.lottiefiles.com      |
+| LottieFiles Search | Search thousands of animations      | Partial | ❌           | https://app.lottiefiles.com/search   |
+| Rive               | Interactive real-time animations    | Partial | ❌           | https://rive.app                     |
+| Lordicon           | Animated Icons                      | Partial | ❌           | https://lordicon.com                 |
+| Framer Motion      | React animation library             | ✅       | ✅           | https://motion.dev                   |
+| Motion One         | Lightweight animation library       | ✅       | ✅           | https://motion.dev                   |
+| GSAP               | Industry standard animation library | Partial | ❌           | https://gsap.com                     |
+| Anime.js           | JavaScript animation engine         | ✅       | ✅           | https://animejs.com                  |
+| AOS                | Animate on Scroll                   | ✅       | ✅           | https://michalsnik.github.io/aos     |
+| ScrollReveal       | Reveal animations                   | ✅       | ✅           | https://scrollrevealjs.org           |
+| Typed.js           | Typing animation                    | ✅       | ✅           | https://mattboldt.com/demos/typed-js |
+| TypeIt             | Typewriter animations               | Partial | ❌           | https://typeitjs.com                 |
+| Vivus              | SVG drawing animation               | ✅       | ✅           | https://maxwellito.github.io/vivus   |
+| Splitting.js       | Text animations                     | ✅       | ✅           | https://splitting.js.org             |
+| Kute.js            | Morph & SVG animations              | ✅       | ✅           | https://thednp.github.io/kute.js     |
+
+---
+
+# 🎬 CSS Animation Libraries
+
+| Resource         | Description             | Link                                            |
+| ---------------- | ----------------------- | ----------------------------------------------- |
+| Animate.css      | Ready-to-use animations | https://animate.style                           |
+| Animista         | CSS animation generator | https://animista.net                            |
+| Hover.css        | Hover effects           | https://ianlunn.github.io/Hover                 |
+| Magic Animations | CSS animations          | https://www.minimamente.com/project/magic       |
+| WickedCSS        | Funny CSS animations    | https://kristofferandreasen.github.io/wickedCSS |
+| CSS Loaders      | Loading animations      | https://css-loaders.com                         |
+| Loading.io       | Loaders & GIFs          | https://loading.io                              |
+| SpinKit          | CSS loading spinners    | https://tobiasahlin.com/spinkit                 |
+
+---
+
+# ⏳ Loading Animations
+
+| Resource      | Description            | Link                               |
+| ------------- | ---------------------- | ---------------------------------- |
+| CSS Loaders   | Pure CSS loaders       | https://css-loaders.com            |
+| Loading.io    | GIF, SVG & CSS loaders | https://loading.io                 |
+| SVG Loaders   | SVG loading animations | https://samherbert.net/svg-loaders |
+| Epic Spinners | Vue loading spinners   | https://epic-spinners.epicmax.co   |
+| Whirl         | CSS loading animations | https://github.com/jh3y/whirl      |
+
+---
+
+# 🌊 Background Generators
+
+| Resource         | Description               | Link                           |
+| ---------------- | ------------------------- | ------------------------------ |
+| Haikei           | SVG background generator  | https://haikei.app             |
+| BGJar            | Beautiful SVG backgrounds | https://bgjar.com              |
+| SVG Backgrounds  | Ready SVG backgrounds     | https://www.svgbackgrounds.com |
+| Hero Patterns    | Repeating SVG patterns    | https://heropatterns.com       |
+| Pattern Monster  | Pattern library           | https://pattern.monster        |
+| PatternPad       | Pattern generator         | https://patternpad.com         |
+| Trianglify       | Triangle backgrounds      | https://trianglify.io          |
+| Blobmaker        | Organic blob generator    | https://www.blobmaker.app      |
+| Get Waves        | SVG wave generator        | https://getwaves.io            |
+| Cool Backgrounds | Gradient backgrounds      | https://coolbackgrounds.io     |
+
+---
+
+# 🌈 SVG Generators
+
+| Resource      | Description       | Link                         |
+| ------------- | ----------------- | ---------------------------- |
+| Haikei        | SVG assets        | https://haikei.app           |
+| SVG Wave      | Wave generator    | https://svgwave.in           |
+| Get Waves     | SVG Waves         | https://getwaves.io          |
+| Shape Divider | Section dividers  | https://www.shapedivider.app |
+| SVG Silh      | SVG illustrations | https://svgsilh.com          |
+| SVG Repo      | SVG assets        | https://www.svgrepo.com      |
+| SVG Porn      | Tech logos        | https://svgporn.com          |
+
+---
+
+# 🔷 Blob Generators
+
+| Resource            | Description           | Link                                            |
+| ------------------- | --------------------- | ----------------------------------------------- |
+| Blobmaker           | Organic blobs         | https://www.blobmaker.app                       |
+| Haikei Blob         | Blob backgrounds      | https://haikei.app                              |
+| Fancy Border Radius | Blob border generator | https://9elements.github.io/fancy-border-radius |
+
+---
+
+# 🌊 Wave Generators
+
+| Resource      | Description   | Link                         |
+| ------------- | ------------- | ---------------------------- |
+| Get Waves     | SVG waves     | https://getwaves.io          |
+| Haikei        | Waves         | https://haikei.app           |
+| Shape Divider | Wave dividers | https://www.shapedivider.app |
+
+---
+
+# 🔳 Pattern Generators
+
+| Resource        | Description          | Link                                 |
+| --------------- | -------------------- | ------------------------------------ |
+| Hero Patterns   | SVG patterns         | https://heropatterns.com             |
+| PatternPad      | Pattern generator    | https://patternpad.com               |
+| Pattern Monster | Pattern collection   | https://pattern.monster              |
+| Doodad          | SVG patterns         | https://doodad.dev/pattern-generator |
+| MagicPattern    | AI pattern generator | https://www.magicpattern.design      |
+
+---
+
+# 🧊 Glassmorphism
+
+| Resource                | Description         | Link                            |
+| ----------------------- | ------------------- | ------------------------------- |
+| Glassmorphism Generator | Generate glass UI   | https://glassmorphism.com       |
+| CSS Scan                | CSS snippets        | https://getcssscan.com          |
+| Figma Glass Plugin      | Glass effect plugin | https://www.figma.com/community |
+
+---
+
+# ⚪ Neumorphism
+
+| Resource       | Description            | Link                   |
+| -------------- | ---------------------- | ---------------------- |
+| Neumorphism.io | Generate neumorphic UI | https://neumorphism.io |
+| CSS Scan       | CSS snippets           | https://getcssscan.com |
+
+---
+
+# 🎨 Color Palettes
+
+| Resource               | Description           | Link                                 |
+| ---------------------- | --------------------- | ------------------------------------ |
+| Coolors                | Palette generator     | https://coolors.co                   |
+| Color Hunt             | Trending palettes     | https://colorhunt.co                 |
+| Happy Hues             | UI color inspiration  | https://www.happyhues.co             |
+| Open Color             | Open-source colors    | https://yeun.github.io/open-color    |
+| Adobe Color            | Professional palettes | https://color.adobe.com              |
+| Material Theme Builder | Material palettes     | https://m3.material.io/theme-builder |
+| Flat UI Colors         | Flat design colors    | https://flatuicolors.com             |
+
+---
+
+# 🌈 Gradient Tools
+
+| Resource      | Description            | Link                     |
+| ------------- | ---------------------- | ------------------------ |
+| CSS Gradient  | CSS gradient generator | https://cssgradient.io   |
+| UI Gradients  | Gradient gallery       | https://uigradients.com  |
+| Grabient      | Gradient collection    | https://grabient.com     |
+| Gradient Hunt | Community gradients    | https://gradienthunt.com |
+| Mesh Gradient | Mesh backgrounds       | https://meshgradient.com |
+
+---
+
+# 🌑 Shadow Generators
+
+| Resource      | Description       | Link                                           |
+| ------------- | ----------------- | ---------------------------------------------- |
+| CSS Scan      | Beautiful shadows | https://getcssscan.com/css-box-shadow-examples |
+| Smooth Shadow | Shadow generator  | https://shadows.brumm.af                       |
+| Neumorphism   | Soft UI shadows   | https://neumorphism.io                         |
+
+---
+
+# ✨ CSS Generators
+
+| Resource              | Description          | Link                                                      |
+| --------------------- | -------------------- | --------------------------------------------------------- |
+| CSS Buttons           | Button generator     | https://cssbuttons.app                                    |
+| CSS Button Animations | Animated button code | https://dev.to/webdeasy/top-20-css-buttons-animations-f41 |
+| EnjoyCSS              | CSS generator        | https://enjoycss.com                                      |
+| CSS Portal            | CSS generators       | https://www.cssportal.com                                 |
+| HTML CSS Tools        | CSS utilities        | https://html-css-js.com                                   |
+
+---
+
+# 🔥 CSS Inspiration
+
+| Resource                 | Description                 | Link                            |
+| ------------------------ | --------------------------- | ------------------------------- |
+| Uiverse                  | Beautiful open-source UI    | https://uiverse.io              |
+| Hover.css                | Hover effects               | https://ianlunn.github.io/Hover |
+| CodePen                  | CSS experiments             | https://codepen.io              |
+| Codrops                  | Advanced frontend tutorials | https://tympanus.net/codrops    |
+| Frontend Mentor Showcase | UI inspiration              | https://www.frontendmentor.io   |
+
+---
+
+# 🧩 UI Component Libraries
+
+> Production-ready UI libraries and component collections for building modern web applications.
+
+| Resource        | Description                        | Free    | Open Source | Link                      |
+| --------------- | ---------------------------------- | ------- | ----------- | ------------------------- |
+| Shadcn/UI       | Modern React components            | ✅       | ✅           | https://ui.shadcn.com     |
+| Magic UI        | Beautiful animated components      | ✅       | ✅           | https://magicui.design    |
+| Aceternity UI   | Premium-quality animated UI        | Partial | ❌           | https://ui.aceternity.com |
+| Origin UI       | Accessible React components        | ✅       | ✅           | https://originui.com      |
+| React Bits      | Animated React components          | ✅       | ✅           | https://reactbits.dev     |
+| Flowbite        | Tailwind components                | ✅       | Partial     | https://flowbite.com      |
+| DaisyUI         | Tailwind CSS components            | ✅       | ✅           | https://daisyui.com       |
+| HyperUI         | Tailwind components                | ✅       | ✅           | https://www.hyperui.dev   |
+| Meraki UI       | Tailwind UI blocks                 | ✅       | ✅           | https://merakiui.com      |
+| Preline UI      | Enterprise Tailwind UI             | ✅       | Partial     | https://preline.co        |
+| Material UI     | Google's React UI library          | ✅       | ✅           | https://mui.com           |
+| Chakra UI       | Accessible React UI                | ✅       | ✅           | https://chakra-ui.com     |
+| Mantine         | Full React UI framework            | ✅       | ✅           | https://mantine.dev       |
+| Ant Design      | Enterprise React components        | ✅       | ✅           | https://ant.design        |
+| NextUI (HeroUI) | Beautiful React components         | ✅       | ✅           | https://www.heroui.com    |
+| Radix UI        | Unstyled accessible components     | ✅       | ✅           | https://www.radix-ui.com  |
+| Headless UI     | Tailwind-ready headless components | ✅       | ✅           | https://headlessui.com    |
+| Ark UI          | Headless component library         | ✅       | ✅           | https://ark-ui.com        |
+| Base UI         | Unstyled React components          | ✅       | ✅           | https://base-ui.com       |
+| Park UI         | Design system components           | ✅       | ✅           | https://park-ui.com       |
+
+---
+
+# 🌿 Tailwind CSS Resources
+
+| Resource            | Description                 | Link                           |
+| ------------------- | --------------------------- | ------------------------------ |
+| Tailwind CSS        | Official Documentation      | https://tailwindcss.com        |
+| Tailwind UI         | Official premium components | https://tailwindui.com         |
+| Tailwind Components | Community components        | https://tailwindcomponents.com |
+| Tailblocks          | Landing page blocks         | https://tailblocks.cc          |
+| Flowbite            | Tailwind component library  | https://flowbite.com           |
+| DaisyUI             | Component framework         | https://daisyui.com            |
+| HyperUI             | UI blocks                   | https://www.hyperui.dev        |
+| Meraki UI           | Components                  | https://merakiui.com           |
+| Mamba UI            | Tailwind UI kit             | https://mambaui.com            |
+| Shuffle.dev         | Landing page builder        | https://shuffle.dev            |
+| Preline UI          | Tailwind UI                 | https://preline.co             |
+| Kombai              | AI Tailwind generator       | https://kombai.com             |
+| TW Elements         | Bootstrap + Tailwind        | https://tw-elements.com        |
+
+---
+
+# ⚛ React Libraries
+
+| Resource        | Description      | Link                                      |
+| --------------- | ---------------- | ----------------------------------------- |
+| React.dev       | Official Docs    | https://react.dev                         |
+| React Router    | Routing          | https://reactrouter.com                   |
+| TanStack Query  | Server state     | https://tanstack.com/query                |
+| Zustand         | State management | https://zustand-demo.pmnd.rs              |
+| Redux Toolkit   | State management | https://redux-toolkit.js.org              |
+| Jotai           | Atomic state     | https://jotai.org                         |
+| Recoil          | State management | https://recoiljs.org                      |
+| React Hook Form | Forms            | https://react-hook-form.com               |
+| Formik          | Forms            | https://formik.org                        |
+| Zod             | Validation       | https://zod.dev                           |
+| Yup             | Validation       | https://github.com/jquense/yup            |
+| SWR             | Data fetching    | https://swr.vercel.app                    |
+| Axios           | HTTP requests    | https://axios-http.com                    |
+| React Icons     | Icon library     | https://react-icons.github.io/react-icons |
+
+---
+
+# ▲ Next.js Resources
+
+| Resource      | Description            | Link                                       |
+| ------------- | ---------------------- | ------------------------------------------ |
+| Next.js       | Official Documentation | https://nextjs.org                         |
+| Vercel        | Deployment             | https://vercel.com                         |
+| Create T3 App | Full-stack starter     | https://create.t3.gg                       |
+| NextAuth      | Authentication         | https://authjs.dev                         |
+| Next Themes   | Dark mode              | https://github.com/pacocoursey/next-themes |
+| Contentlayer  | Content management     | https://contentlayer.dev                   |
+
+---
+
+# 🎯 Hero Sections
+
+| Resource        | Description        | Link                        |
+| --------------- | ------------------ | --------------------------- |
+| HeroUI          | Hero sections      | https://www.heroui.com      |
+| Tailblocks      | Hero blocks        | https://tailblocks.cc       |
+| Cruip           | Landing components | https://cruip.com           |
+| Shuffle         | Hero generators    | https://shuffle.dev         |
+| Flowbite Blocks | Hero templates     | https://flowbite.com/blocks |
+
+---
+
+# 📋 Forms
+
+| Resource        | Description       | Link                           |
+| --------------- | ----------------- | ------------------------------ |
+| React Hook Form | Form management   | https://react-hook-form.com    |
+| Formik          | React forms       | https://formik.org             |
+| Zod             | Schema validation | https://zod.dev                |
+| Yup             | Validation        | https://github.com/jquense/yup |
+| Form Builder    | Form builder      | https://formbuilder.online     |
+
+---
+
+# 📊 Charts & Data Visualization
+
+| Resource       | Description          | Link                       |
+| -------------- | -------------------- | -------------------------- |
+| Recharts       | React charts         | https://recharts.org       |
+| Chart.js       | JavaScript charts    | https://chartjs.org        |
+| ApexCharts     | Interactive charts   | https://apexcharts.com     |
+| Nivo           | React charts         | https://nivo.rocks         |
+| Apache ECharts | Enterprise charts    | https://echarts.apache.org |
+| VisX           | Airbnb visualization | https://airbnb.io/visx     |
+| D3.js          | Data visualization   | https://d3js.org           |
+
+---
+
+# 📋 Tables & Data Grids
+
+| Resource             | Description          | Link                                 |
+| -------------------- | -------------------- | ------------------------------------ |
+| TanStack Table       | Powerful React table | https://tanstack.com/table           |
+| AG Grid              | Enterprise grid      | https://www.ag-grid.com              |
+| Material React Table | React data table     | https://www.material-react-table.com |
+| DataTables           | HTML tables          | https://datatables.net               |
+| Grid.js              | Lightweight table    | https://gridjs.io                    |
+
+---
+
+# 🎠 Carousels & Sliders
+
+| Resource       | Description          | Link                               |
+| -------------- | -------------------- | ---------------------------------- |
+| Swiper.js      | Modern slider        | https://swiperjs.com               |
+| Embla Carousel | Lightweight carousel | https://www.embla-carousel.com     |
+| Splide         | Responsive slider    | https://splidejs.com               |
+| Keen Slider    | Touch slider         | https://keen-slider.io             |
+| Slick Carousel | Popular slider       | https://kenwheeler.github.io/slick |
+
+---
+
+# 🍔 Navigation Components
+
+| Resource              | Description         | Link                     |
+| --------------------- | ------------------- | ------------------------ |
+| Radix Navigation Menu | Accessible menus    | https://www.radix-ui.com |
+| Headless UI Menu      | Dropdowns           | https://headlessui.com   |
+| Flowbite Navbar       | Tailwind navigation | https://flowbite.com     |
+| HyperUI Navigation    | Navbar examples     | https://www.hyperui.dev  |
+
+---
+
+# 💳 Pricing Sections
+
+| Resource            | Description        | Link                           |
+| ------------------- | ------------------ | ------------------------------ |
+| Cruip               | SaaS pricing pages | https://cruip.com              |
+| Tailwind Components | Pricing UI         | https://tailwindcomponents.com |
+| Flowbite Blocks     | Pricing templates  | https://flowbite.com/blocks    |
+| Shuffle.dev         | Pricing sections   | https://shuffle.dev            |
+
+---
+
+# 🛍️ E-commerce UI
+
+| Resource        | Description           | Link                        |
+| --------------- | --------------------- | --------------------------- |
+| Medusa          | Open-source commerce  | https://medusajs.com        |
+| Commerce.js     | Commerce APIs         | https://commercejs.com      |
+| Shopify Polaris | Shopify design system | https://polaris.shopify.com |
+| Saleor          | Headless commerce     | https://saleor.io           |
+| Vendure         | Commerce framework    | https://vendure.io          |
+
+---
+
+# 📱 Mobile UI Inspiration
+
+| Resource   | Description        | Link                   |
+| ---------- | ------------------ | ---------------------- |
+| Mobbin     | Mobile UI library  | https://mobbin.com     |
+| Refero     | UI inspiration     | https://refero.design  |
+| Screenlane | Mobile screenshots | https://screenlane.com |
+| Pttrns     | Mobile patterns    | https://pttrns.com     |
+
+---
+
+# 🎯 Landing Page Inspiration
+
+| Resource          | Description             | Link                        |
+| ----------------- | ----------------------- | --------------------------- |
+| Land-book         | Landing page gallery    | https://land-book.com       |
+| Lapa Ninja        | Landing inspiration     | https://www.lapa.ninja      |
+| One Page Love     | Single-page websites    | https://onepagelove.com     |
+| Godly             | Curated web inspiration | https://godly.website       |
+| SaaS Landing Page | SaaS examples           | https://saaslandingpage.com |
+| Maxibestofone     | Best landing pages      | https://maxibestof.one      |
+
+---
+
+# 🎨 Figma Resources
+
+> Everything you need to design beautiful interfaces before writing a single line of code.
+
+| Resource            | Description                  | Free | Link                                    |
+| ------------------- | ---------------------------- | ---- | --------------------------------------- |
+| Figma               | Official Design Tool         | ✅    | https://figma.com                       |
+| Figma Community     | UI Kits, Plugins & Templates | ✅    | https://figma.com/community             |
+| FigJam              | Whiteboard & Brainstorming   | ✅    | https://figma.com/figjam                |
+| UI Prep             | UI Inspiration               | ✅    | https://uiprep.com                      |
+| Figma Elements      | Figma Assets                 | ✅    | https://figmaelements.com               |
+| FigmaCrush          | Free UI Kits                 | ✅    | https://figmacrush.com                  |
+| Figma Freebies      | Free Templates               | ✅    | https://figmafreebies.com               |
+| Design Systems Repo | Design Systems Collection    | ✅    | https://designsystemsrepo.com           |
+| Wireframe Kit       | Wireframes                   | ✅    | https://www.figma.com/community         |
+| Figma Plugins       | Plugin Collection            | ✅    | https://www.figma.com/community/plugins |
+
+---
+
+# 🎨 Design Systems
+
+| Resource                   | Description            | Link                               |
+| -------------------------- | ---------------------- | ---------------------------------- |
+| Material Design            | Google's Design System | https://m3.material.io             |
+| Human Interface Guidelines | Apple Design           | https://developer.apple.com/design |
+| Fluent Design              | Microsoft Design       | https://fluent2.microsoft.design   |
+| Carbon Design              | IBM Design System      | https://carbondesignsystem.com     |
+| Polaris                    | Shopify Design System  | https://polaris.shopify.com        |
+| Atlassian Design           | Atlassian Components   | https://atlassian.design           |
+| Ant Design                 | Enterprise Design      | https://ant.design                 |
+| Chakra UI                  | React Design System    | https://chakra-ui.com              |
+| Radix UI                   | Accessible Components  | https://radix-ui.com               |
+| Base UI                    | Unstyled Components    | https://base-ui.com                |
+
+---
+
+# 🎯 UI Inspiration
+
+| Resource          | Description            | Link                        |
+| ----------------- | ---------------------- | --------------------------- |
+| Dribbble          | UI Showcase            | https://dribbble.com        |
+| Behance           | Creative Portfolio     | https://behance.net         |
+| Awwwards          | Award-winning Websites | https://awwwards.com        |
+| Godly             | Beautiful Websites     | https://godly.website       |
+| Land-book         | Landing Pages          | https://land-book.com       |
+| Lapa Ninja        | Landing Inspiration    | https://www.lapa.ninja      |
+| One Page Love     | Single Page Websites   | https://onepagelove.com     |
+| Site Inspire      | Website Gallery        | https://siteinspire.com     |
+| Collect UI        | Daily UI Inspiration   | https://collectui.com       |
+| UI Garage         | UI Patterns            | https://uigarage.net        |
+| CSS Design Awards | Premium Websites       | https://cssdesignawards.com |
+| Maxibestofone     | Startup Inspiration    | https://maxibestof.one      |
+| Httpster          | Creative Websites      | https://httpster.net        |
+| Footer.design     | Footer Inspiration     | https://footer.design       |
+| Navbar Gallery    | Navigation Inspiration | https://www.navbar.gallery  |
+
+---
+
+# 📱 Mobile UI Inspiration
+
+| Resource   | Description            | Link                   |
+| ---------- | ---------------------- | ---------------------- |
+| Mobbin     | Mobile UI Library      | https://mobbin.com     |
+| Refero     | Real Product Screens   | https://refero.design  |
+| Pttrns     | Mobile Design Patterns | https://pttrns.com     |
+| Screenlane | Mobile UI Screenshots  | https://screenlane.com |
+| UX Archive | User Flows             | https://uxarchive.com  |
+
+---
+
+# 🧠 UX Resources
+
+| Resource                      | Description              | Link                           |
+| ----------------------------- | ------------------------ | ------------------------------ |
+| Nielsen Norman Group          | World's Best UX Articles | https://nngroup.com            |
+| Laws of UX                    | UX Principles            | https://lawsofux.com           |
+| Baymard Institute             | UX Research              | https://baymard.com            |
+| UX Planet                     | UX Articles              | https://uxplanet.org           |
+| UX Collective                 | UX Blog                  | https://uxdesign.cc            |
+| Interaction Design Foundation | UX Learning              | https://interaction-design.org |
+| UX Booth                      | UX Tutorials             | https://uxbooth.com            |
+| Page Flows                    | User Flows               | https://pageflows.com          |
+| Smashing Magazine UX          | UX Articles              | https://smashingmagazine.com   |
+| UX Movement                   | UX Tips                  | https://uxmovement.com         |
+
+---
+
+# 🧪 User Research
+
+| Resource          | Description       | Link                          |
+| ----------------- | ----------------- | ----------------------------- |
+| Maze              | User Testing      | https://maze.co               |
+| Hotjar            | Heatmaps          | https://hotjar.com            |
+| Microsoft Clarity | Session Recording | https://clarity.microsoft.com |
+| Useberry          | Prototype Testing | https://useberry.com          |
+| Optimal Workshop  | UX Research       | https://optimalworkshop.com   |
+
+---
+
+# 📝 Wireframing
+
+| Resource     | Description              | Link                     |
+| ------------ | ------------------------ | ------------------------ |
+| Excalidraw   | Hand Drawn Wireframes    | https://excalidraw.com   |
+| Wireframe.cc | Simple Wireframes        | https://wireframe.cc     |
+| Balsamiq     | Professional Wireframing | https://balsamiq.com     |
+| MockFlow     | Wireframes               | https://mockflow.com     |
+| FigJam       | Brainstorming            | https://figma.com/figjam |
+
+---
+
+# 🎬 Prototyping
+
+| Resource        | Description          | Link                        |
+| --------------- | -------------------- | --------------------------- |
+| ProtoPie        | Advanced Prototypes  | https://protopie.io         |
+| Framer          | Interactive Websites | https://framer.com          |
+| Principle       | macOS Prototype Tool | https://principleformac.com |
+| Figma Prototype | Built-in Prototype   | https://figma.com           |
+| InVision        | Interactive Design   | https://invisionapp.com     |
+
+---
+
+# 📱 Device Mockups
+
+| Resource     | Description        | Link                     |
+| ------------ | ------------------ | ------------------------ |
+| Mockup World | Device Mockups     | https://mockupworld.co   |
+| Smartmockups | Product Mockups    | https://smartmockups.com |
+| Shots.so     | Browser Mockups    | https://shots.so         |
+| Screely      | Screenshot Mockups | https://screely.com      |
+| Previewed    | App Mockups        | https://previewed.app    |
+
+---
+
+# 🔤 Fonts
+
+| Resource      | Description             | Link                     |
+| ------------- | ----------------------- | ------------------------ |
+| Google Fonts  | Largest Font Collection | https://fonts.google.com |
+| Fontshare     | Professional Fonts      | https://fontshare.com    |
+| Bunny Fonts   | Privacy Friendly Fonts  | https://fonts.bunny.net  |
+| Font Squirrel | Commercial Fonts        | https://fontsquirrel.com |
+| DaFont        | Creative Fonts          | https://dafont.com       |
+| Adobe Fonts   | Premium Fonts           | https://fonts.adobe.com  |
+| Velvetyne     | Experimental Fonts      | https://velvetyne.fr     |
+
+---
+
+# 🎨 Font Pairing
+
+| Resource      | Description            | Link                      |
+| ------------- | ---------------------- | ------------------------- |
+| Fontjoy       | AI Font Pairing        | https://fontjoy.com       |
+| Fontpair      | Font Combinations      | https://fontpair.co       |
+| Typespiration | Typography Inspiration | https://typespiration.com |
+
+---
+
+# ♿ Accessibility
+
+| Resource          | Description           | Link                                         |
+| ----------------- | --------------------- | -------------------------------------------- |
+| WAVE              | Accessibility Checker | https://wave.webaim.org                      |
+| axe DevTools      | Accessibility Testing | https://deque.com/axe                        |
+| Stark             | Accessibility Plugin  | https://stark.co                             |
+| Color Safe        | Accessible Colors     | https://colorsafe.co                         |
+| Contrast Checker  | WCAG Checker          | https://webaim.org/resources/contrastchecker |
+| Accessible Colors | Color Contrast        | https://accessible-colors.com                |
+
+---
+
+# 🌍 Browser Extensions
+
+| Extension             | Description               | Link                                          |
+| --------------------- | ------------------------- | --------------------------------------------- |
+| Wappalyzer            | Detect Website Tech Stack | https://www.wappalyzer.com                    |
+| React Developer Tools | React Inspector           | https://react.dev/learn/react-developer-tools |
+| ColorZilla            | Color Picker              | https://www.colorzilla.com                    |
+| WhatFont              | Identify Fonts            | https://www.whatfontis.com                    |
+| CSS Peeper            | Inspect CSS               | https://csspeeper.com                         |
+| VisBug                | Visual CSS Editing        | https://visbug.web.app                        |
+| SVG Gobbler           | Download SVG Assets       | https://svg-gobbler.com                       |
+| Lighthouse            | Performance Audit         | https://developer.chrome.com/docs/lighthouse  |
+
+---
+
+# 🛠 Productivity Tools
+
+| Tool            | Description               | Link                    |
+| --------------- | ------------------------- | ----------------------- |
+| Ray.so          | Beautiful Code Images     | https://ray.so          |
+| Carbon          | Code Screenshot Generator | https://carbon.now.sh   |
+| Excalidraw      | Whiteboard                | https://excalidraw.com  |
+| Eraser          | System Design Diagrams    | https://eraser.io       |
+| JSON Crack      | Visualize JSON            | https://jsoncrack.com   |
+| Transform.tools | Data Conversion           | https://transform.tools |
+| TinyPNG         | Compress Images           | https://tinypng.com     |
+| Squoosh         | Image Optimization        | https://squoosh.app     |
+
+---
+
+# 👥 Design Communities
+
+| Community        | Description      | Link                                |
+| ---------------- | ---------------- | ----------------------------------- |
+| Designer Hangout | UX Community     | https://designerhangout.co          |
+| Reddit UI Design | UI Discussions   | https://reddit.com/r/UI_Design      |
+| Reddit UX Design | UX Discussions   | https://reddit.com/r/userexperience |
+| Figma Community  | Design Sharing   | https://figma.com/community         |
+| Dribbble         | Designer Network | https://dribbble.com                |
+
+---
+
+
+# 💻 Developer Arsenal
+
+> The ultimate collection of developer tools, APIs, cloud platforms, DevOps, testing utilities, deployment services, AI APIs, documentation tools, and everything required to build and ship production-ready applications.
+
+---
+
+# 💻 Code Editors & IDEs
+
+| Tool               | Description              | Free    | Link                          |
+| ------------------ | ------------------------ | ------- | ----------------------------- |
+| Visual Studio Code | Most popular code editor | ✅       | https://code.visualstudio.com |
+| Cursor             | AI-powered VS Code       | Partial | https://cursor.com            |
+| Windsurf           | AI IDE                   | Partial | https://windsurf.com          |
+| Zed                | High-performance editor  | ✅       | https://zed.dev               |
+| JetBrains IDEs     | Professional IDEs        | Partial | https://www.jetbrains.com     |
+| Sublime Text       | Lightweight editor       | Partial | https://www.sublimetext.com   |
+| Vim                | Terminal editor          | ✅       | https://www.vim.org           |
+| Neovim             | Modern Vim               | ✅       | https://neovim.io             |
+
+---
+
+# 🧩 Best VS Code Extensions
+
+| Extension                 | Purpose                  |
+| ------------------------- | ------------------------ |
+| ESLint                    | JavaScript linting       |
+| Prettier                  | Code formatting          |
+| Tailwind CSS IntelliSense | Tailwind autocomplete    |
+| GitLens                   | Git visualization        |
+| Error Lens                | Inline errors            |
+| Path Intellisense         | Auto-complete paths      |
+| Auto Rename Tag           | Rename paired HTML tags  |
+| Auto Close Tag            | Auto close HTML tags     |
+| Live Server               | Static web server        |
+| Thunder Client            | API testing              |
+| REST Client               | Test APIs in editor      |
+| Docker                    | Docker support           |
+| GitHub Copilot            | AI coding assistant      |
+| Continue.dev              | Open-source AI assistant |
+| Better Comments           | Colored comments         |
+| Import Cost               | Package size             |
+| Code Spell Checker        | Spell checking           |
+| TODO Highlight            | Highlight TODOs          |
+| Color Highlight           | Display colors           |
+| Markdown All in One       | Markdown support         |
+
+---
+
+# 🌐 Browsers for Development
+
+| Browser                   | Link                                      |
+| ------------------------- | ----------------------------------------- |
+| Google Chrome             | https://google.com/chrome                 |
+| Firefox Developer Edition | https://www.mozilla.org/firefox/developer |
+| Microsoft Edge            | https://microsoft.com/edge                |
+| Brave                     | https://brave.com                         |
+
+---
+
+# 🧪 API Development & Testing
+
+| Tool        | Description             | Link                                    |
+| ----------- | ----------------------- | --------------------------------------- |
+| Postman     | API Testing             | https://postman.com                     |
+| Bruno       | Open-source API client  | https://usebruno.com                    |
+| Insomnia    | API Client              | https://insomnia.rest                   |
+| Hoppscotch  | Open-source API testing | https://hoppscotch.io                   |
+| Swagger     | API Documentation       | https://swagger.io                      |
+| OpenAPI     | API Specification       | https://www.openapis.org                |
+| MockAPI     | Mock REST APIs          | https://mockapi.io                      |
+| JSON Server | Fake REST API           | https://github.com/typicode/json-server |
+
+---
+
+# ☁️ Cloud Platforms
+
+| Platform               | Link                          |
+| ---------------------- | ----------------------------- |
+| Google Cloud           | https://cloud.google.com      |
+| AWS                    | https://aws.amazon.com        |
+| Microsoft Azure        | https://azure.microsoft.com   |
+| DigitalOcean           | https://digitalocean.com      |
+| Oracle Cloud Free Tier | https://oracle.com/cloud/free |
+| Cloudflare             | https://cloudflare.com        |
+| Render                 | https://render.com            |
+| Fly.io                 | https://fly.io                |
+
+---
+
+# 🚀 Deployment Platforms
+
+| Platform         | Best For           | Link                         |
+| ---------------- | ------------------ | ---------------------------- |
+| Vercel           | Next.js            | https://vercel.com           |
+| Netlify          | Static Sites       | https://netlify.com          |
+| Railway          | Full Stack Apps    | https://railway.app          |
+| Render           | Backend + Frontend | https://render.com           |
+| Firebase Hosting | Web Apps           | https://firebase.google.com  |
+| GitHub Pages     | Static Websites    | https://pages.github.com     |
+| Surge            | Static Deployment  | https://surge.sh             |
+| Cloudflare Pages | JAMStack           | https://pages.cloudflare.com |
+
+---
+
+# 🗄️ Databases
+
+| Database           | Type                  | Link                        |
+| ------------------ | --------------------- | --------------------------- |
+| MongoDB            | NoSQL                 | https://mongodb.com         |
+| PostgreSQL         | SQL                   | https://postgresql.org      |
+| MySQL              | SQL                   | https://mysql.com           |
+| MariaDB            | SQL                   | https://mariadb.org         |
+| SQLite             | Embedded DB           | https://sqlite.org          |
+| Supabase           | PostgreSQL Backend    | https://supabase.com        |
+| PlanetScale        | MySQL Cloud           | https://planetscale.com     |
+| Neon               | Serverless PostgreSQL | https://neon.tech           |
+| Turso              | SQLite Cloud          | https://turso.tech          |
+| Firebase Firestore | NoSQL                 | https://firebase.google.com |
+
+---
+
+# 🔐 Authentication
+
+| Tool          | Link                        |
+| ------------- | --------------------------- |
+| Auth.js       | https://authjs.dev          |
+| Clerk         | https://clerk.com           |
+| Better Auth   | https://better-auth.com     |
+| Firebase Auth | https://firebase.google.com |
+| Supabase Auth | https://supabase.com        |
+| Auth0         | https://auth0.com           |
+| Keycloak      | https://keycloak.org        |
+
+---
+
+# 📧 Email Services
+
+| Service   | Link                       |
+| --------- | -------------------------- |
+| Resend    | https://resend.com         |
+| EmailJS   | https://emailjs.com        |
+| SendGrid  | https://sendgrid.com       |
+| Mailgun   | https://mailgun.com        |
+| Brevo     | https://brevo.com          |
+| Mailchimp | https://mailchimp.com      |
+| AWS SES   | https://aws.amazon.com/ses |
+
+---
+
+# 💳 Payment Gateways
+
+| Gateway       | Link                     |
+| ------------- | ------------------------ |
+| Stripe        | https://stripe.com       |
+| Razorpay      | https://razorpay.com     |
+| PayPal        | https://paypal.com       |
+| Cashfree      | https://cashfree.com     |
+| Paddle        | https://paddle.com       |
+| Lemon Squeezy | https://lemonsqueezy.com |
+
+---
+
+# 📈 Analytics
+
+| Tool              | Link                          |
+| ----------------- | ----------------------------- |
+| Google Analytics  | https://analytics.google.com  |
+| Microsoft Clarity | https://clarity.microsoft.com |
+| Plausible         | https://plausible.io          |
+| Umami             | https://umami.is              |
+| Mixpanel          | https://mixpanel.com          |
+| PostHog           | https://posthog.com           |
+
+---
+
+# 🔍 SEO Tools
+
+| Tool                      | Link                                         |
+| ------------------------- | -------------------------------------------- |
+| Google Search Console     | https://search.google.com/search-console     |
+| Google PageSpeed Insights | https://pagespeed.web.dev                    |
+| Lighthouse                | https://developer.chrome.com/docs/lighthouse |
+| Ahrefs Webmaster Tools    | https://ahrefs.com/webmaster-tools           |
+| Screaming Frog            | https://screamingfrog.co.uk                  |
+| GTmetrix                  | https://gtmetrix.com                         |
+| Rich Results Test         | https://search.google.com/test/rich-results  |
+
+---
+
+# ⚡ Performance Optimization
+
+| Tool         | Link                     |
+| ------------ | ------------------------ |
+| TinyPNG      | https://tinypng.com      |
+| Squoosh      | https://squoosh.app      |
+| ImageOptim   | https://imageoptim.com   |
+| Bundlephobia | https://bundlephobia.com |
+| WebPageTest  | https://webpagetest.org  |
+
+---
+
+# 🐳 Docker & DevOps
+
+| Tool           | Link                            |
+| -------------- | ------------------------------- |
+| Docker         | https://docker.com              |
+| Docker Hub     | https://hub.docker.com          |
+| Docker Compose | https://docs.docker.com/compose |
+| Kubernetes     | https://kubernetes.io           |
+| Helm           | https://helm.sh                 |
+| Portainer      | https://portainer.io            |
+
+---
+
+# 🔄 CI/CD
+
+| Platform        | Link                                |
+| --------------- | ----------------------------------- |
+| GitHub Actions  | https://github.com/features/actions |
+| GitLab CI       | https://gitlab.com                  |
+| CircleCI        | https://circleci.com                |
+| Jenkins         | https://jenkins.io                  |
+| Azure Pipelines | https://azure.microsoft.com         |
+
+---
+
+# 🤖 AI APIs & Models
+
+| Tool             | Link                        |
+| ---------------- | --------------------------- |
+| OpenAI           | https://platform.openai.com |
+| Google AI Studio | https://aistudio.google.com |
+| Anthropic        | https://anthropic.com       |
+| Groq             | https://groq.com            |
+| Hugging Face     | https://huggingface.co      |
+| Replicate        | https://replicate.com       |
+| Together AI      | https://together.ai         |
+| OpenRouter       | https://openrouter.ai       |
+
+---
+
+# 📚 Documentation
+
+| Tool       | Link                     |
+| ---------- | ------------------------ |
+| Docusaurus | https://docusaurus.io    |
+| Mintlify   | https://mintlify.com     |
+| GitBook    | https://gitbook.com      |
+| ReadMe     | https://readme.com       |
+| MkDocs     | https://mkdocs.org       |
+| Storybook  | https://storybook.js.org |
+
+---
+
+# 📝 Markdown Tools
+
+| Tool           | Link                      |
+| -------------- | ------------------------- |
+| StackEdit      | https://stackedit.io      |
+| Dillinger      | https://dillinger.io      |
+| Markdown Guide | https://markdownguide.org |
+| Mermaid        | https://mermaid.js.org    |
+
+---
+
+# 🧰 CLI Tools
+
+| Tool       | Link                   |
+| ---------- | ---------------------- |
+| npm        | https://npmjs.com      |
+| pnpm       | https://pnpm.io        |
+| Yarn       | https://yarnpkg.com    |
+| Bun        | https://bun.sh         |
+| Homebrew   | https://brew.sh        |
+| Scoop      | https://scoop.sh       |
+| Chocolatey | https://chocolatey.org |
+
+---
+
+# 📦 Package Registries
+
+| Registry | Link                 |
+| -------- | -------------------- |
+| npm      | https://npmjs.com    |
+| jsDelivr | https://jsdelivr.com |
+| UNPKG    | https://unpkg.com    |
+| CDNJS    | https://cdnjs.com    |
+| Skypack  | https://skypack.dev  |
+
+---
+
+# 🌐 APIs for Development
+
+| API             | Link                                 |
+| --------------- | ------------------------------------ |
+| JSONPlaceholder | https://jsonplaceholder.typicode.com |
+| DummyJSON       | https://dummyjson.com                |
+| RandomUser      | https://randomuser.me                |
+| OpenWeather     | https://openweathermap.org           |
+| REST Countries  | https://restcountries.com            |
+| Cat Facts       | https://catfact.ninja                |
+| Dog API         | https://dog.ceo/dog-api              |
+| PokéAPI         | https://pokeapi.co                   |
+
+---
+
+# 🐙 Git & GitHub
+
+| Resource        | Link                                                       |
+| --------------- | ---------------------------------------------------------- |
+| Git             | https://git-scm.com                                        |
+| GitHub          | https://github.com                                         |
+| GitHub Skills   | https://skills.github.com                                  |
+| GitHub Docs     | https://docs.github.com                                    |
+| Git Cheat Sheet | https://education.github.com/git-cheat-sheet-education.pdf |
+
+---
+
+
+
+
+
+
+This next section is probably the **most valuable** one for actual UI/UX work. It's where good interfaces stop looking like "I discovered `border-radius: 12px` yesterday" and start looking like products people actually enjoy using. 😤
